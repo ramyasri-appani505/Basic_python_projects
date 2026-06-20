@@ -1,0 +1,7 @@
+Portfolio Summary
+-----------------
+ABCD: 3 shares × $450 = $1350
+RAMS: 5 shares × $280 = $1400
+SUDO: 4 shares × $350 = $1400
+
+Total Investment Value = $4150
